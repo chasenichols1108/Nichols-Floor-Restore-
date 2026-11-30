@@ -42,3 +42,10 @@ li {
   margin: 20px 0;
 }
 
+p {
+  color: white;
+  max-width: 800px;
+  margin: 20px auto;
+  line-height: 1.6;
+}
+
