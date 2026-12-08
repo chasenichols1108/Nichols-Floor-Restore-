@@ -49,3 +49,41 @@ p {
   line-height: 1.8;
 }
 
+.project {
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: left;
+}
+ 
+.work-photo-left {
+    float: left;
+    width: 350px;
+    margin: 0 20px 15px 0;
+    border-radius: 8px;
+}
+ 
+.work-photo-right {
+    float: right;
+    width: 350px;
+    margin: 0 0 15px 20px;
+    border-radius: 8px;
+}
+ 
+.project::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+ 
+.before-after {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+ 
+.before-after img {
+    width: 350px;
+    max-width: 100%;
+}
