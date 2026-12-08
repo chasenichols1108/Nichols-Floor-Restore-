@@ -83,8 +83,8 @@ li {
 }
 
 .before-after img {
-    width: 300px;
-    border-radius: 8px;
+    width: 400px;
+    max-width: 100%;
 }
 
 /* Mobile Layout */
