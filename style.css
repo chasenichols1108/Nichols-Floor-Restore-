@@ -193,3 +193,37 @@ li {
         align-items: center;
     }
 }
+
+/* Your existing CSS above stays exactly the same */
+
+
+
+/* Services Page */
+.services-list {
+    max-width: 600px;
+    margin: 20px auto 40px auto;
+    text-align: left;
+}
+
+.services-list li {
+    margin-bottom: 10px;
+}
+
+.service-table {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.service-table th,
+.service-table td {
+    border: 1px solid #444;
+    padding: 12px;
+    text-align: left;
+}
+
+.service-table th {
+    background-color: #222;
+    color: white;
+}
