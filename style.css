@@ -116,9 +116,61 @@ li {
 /* Previous Work Projects */
 .project {
     display: flex;
-    align-items: flex-end;
-    gap: 25px;
-    max-
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 50px auto;
+    text-align: left;
+}
+
+.project img {
+    width: 500px;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.project-text {
+    flex: 1;
+    max-width: 450px;
+}
+
+.project-text p {
+    margin: 0;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Before and After Section */
+.before-after {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin: 40px 0;
+}
+
+.before-after img {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* About Page */
+.about-card {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 25px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background-color: #111;
+}
+
+.about-card p {
+    max-width: 700px;
+    margin: 15px auto;
+}
 .about-card {
     max-width: 800px;
     margin: 35px auto;
