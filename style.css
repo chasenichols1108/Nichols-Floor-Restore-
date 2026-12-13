@@ -184,3 +184,48 @@ li {
     max-width: 700px;
     margin: 15px auto;
 }
+
+
+/* Services Page */
+
+.services-box {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #111;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.services-list {
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.services-list li {
+    margin-bottom: 12px;
+}
+
+.service-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.service-table th,
+.service-table td {
+    border: 2px solid #555;
+    padding: 15px;
+    text-align: left;
+}
+
+.service-table th {
+    background-color: #222;
+    color: white;
+    font-size: 1.1rem;
+}
+
+.service-table tr:nth-child(even) {
+    background-color: #1a1a1a;
+}
